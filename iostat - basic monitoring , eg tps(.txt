@@ -1,0 +1,14 @@
+iostat - basic monitoring , eg :tps(transaction per second)
+iostat 2 4  - it will list 4 times in 2 second gap 
+
+iotop - input and output table of power (by default not installed)
+dstat - input and output data info (by default not installed)
+
+atop - live monitoring disk
+ioping - dev/xdav1 - ioping is a quick and dirty storage volume latency checker
+
+free-m - it will print ram info
+
+=================================================================================
+
+CPU 
